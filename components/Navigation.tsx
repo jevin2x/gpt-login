@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useState } from "react";
 import Image from "next/image";
 
@@ -6,6 +8,7 @@ export default function Navigation() {
 
   return (
     <div className="relative z-50 flex items-center justify-between px-4 sm:px-6 lg:px-8 py-4">
+      
       <div className="flex items-center gap-3 sm:gap-5">
         <Image
           src="https://cdn-icons-png.flaticon.com/128/11865/11865326.png"
